@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-01",
   "items": [
+    {
+      "id": "openalex-w7240563047",
+      "discoveredAt": "2026-12-01",
+      "title": "Artificial intelligence for personalized and ethical political campaign decision-making",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5367-5383",
+      "source": "OpenAlex",
+      "sourceType": "journal article",
+      "publishedAt": "2026-12-01",
+      "journal": "IAES International Journal of Artificial Intelligence",
+      "doi": "10.11591/ijai.v15.i6.pp5367-5383",
+      "relatedConcepts": [
+        "ai-assisted-decisions"
+      ],
+      "whyItMatters": "Potential update for the AI-assisted decisions research track; needs source review before changing any canonical claim.",
+      "score": 6,
+      "rankingReasons": [
+        "journal or review source type",
+        "human-AI decision relevance"
+      ],
+      "status": "new"
+    },
     {
       "id": "arxiv-2611.05720",
       "discoveredAt": "2026-11-17",
