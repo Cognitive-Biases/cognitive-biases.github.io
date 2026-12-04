@@ -1,8 +1,209 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "description": "Machine-collected research candidates for AI systematic bias review. Inclusion here does not make a finding canonical.",
   "entries": [
+    {
+      "id": "arxiv-2611.37292",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries",
+      "summary": "Large language models (LLMs) increasingly both generate and evaluate summaries, but fair comparison is difficult because judge bias can dominate genuine quality differences. We summarize 200 recent Guardian Science articles with four open-weight LLMs and compare them with four LLM judges. Length dominates uncontrolled comparisons, with the longer summary winning 74% of decided pairs, a share that drops to 57% once a fixed length budget is enforced with Divide-Verify-Refine. Position then takes over - under forced choice, order-swapped comparisons flip on up to 53% of pairs, and the favored slot is the one adjacent to the article, surfacing as recency or primacy according to prompt layout - yet the pairs a judge flips on are only negligibly more similar than those it ranks consistently. This is consistent with position serving as a fallback when quality differences are difficult to distinguish. Combining an Equal option with reflection reduces total order disagreement by 44-65% in all eight judge-placement settings. These outcomes are label-free diagnostics of judge invariance. They measure self-consistency rather than agreement with human preference. Within this setting, they argue for designing LLM summarization evaluation jointly around candidate-side length control and order-swapped judge protocols combining an Equal option with reflection.",
+      "publishedAt": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37292",
+      "tags": [
+        "llm-as-a-judge",
+        "position-and-order",
+        "summarization-integrity"
+      ],
+      "score": 10,
+      "whyItMatters": "Potential update to evaluator reliability, position, verbosity or judge-bias evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.00761",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Knowing Without Saying: How Contextual Evidence Survives but Fails to Surface in Transformers",
+      "summary": "Large language models frequently ignore in-context evidence that contradicts their parametric priors, producing answers that reflect default beliefs rather than the supplied passage, a phenomenon termed knowledge conflict. This failure is commonly attributed to insufficient encoding of the contextual signal. We challenge this explanation. Through systematic, layer-by-layer analysis in a controlled multi-hop question-answering setting, we show that models can favor the context-supported answer in their intermediate representations, yet suppress it in the final layers before generation. We term this late-layer reversal: the representational support for the evidence answer rises through the middle layers, then collapses in the final approximately 40% of the network. To explain this phenomenon, we identify a Dual-Track computational structure within the transformer's hidden state. A knowledge direction, recovered by a learned linear probe, makes answer-related information linearly readable; a nearly orthogonal output direction, aligned with the unembedding geometry, determines the model's prediction. Interventions along the knowledge direction have much weaker effects than those along the output direction: targeted suppression of prior-restoring computation makes the model prefer the contextual answer over the prior in 96.9% of collapse cases. Our findings across nine model-dataset combinations show that knowledge conflict failures can arise after contextual evidence has entered the model's computation, when the generation pathway restores the prior answer.",
+      "publishedAt": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00761",
+      "tags": [
+        "rag-source-conflict",
+        "long-context"
+      ],
+      "score": 8,
+      "whyItMatters": "Potential update to RAG source-conflict and external-assertion susceptibility evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "openalex-w7242502717",
+      "source": "OpenAlex",
+      "sourceType": "peer reviewed journal or proceedings",
+      "title": "Replication Package for \"Does the Model Hold Its Ground? Measuring Sycophancy of Large Language Models in Code Vulnerability Detection\"",
+      "summary": "",
+      "publishedAt": "2026-12-03",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24792409",
+      "url": "https://doi.org/10.5281/zenodo.24792409",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 7,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "openalex-w7242075335",
+      "source": "OpenAlex",
+      "sourceType": "peer reviewed journal or proceedings",
+      "title": "Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating Measurement Flattery in Qualitative Profiling",
+      "summary": "",
+      "publishedAt": "2026-12-02",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24734928",
+      "url": "https://doi.org/10.5281/zenodo.24734928",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 7,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "openalex-w7242366599",
+      "source": "OpenAlex",
+      "sourceType": "peer reviewed journal or proceedings",
+      "title": "Position Bias en sistemes de recomanació basats en LLM: una anàlisi experimental amb estratègies comparatives de mitigació",
+      "summary": "",
+      "publishedAt": "2026-12-01",
+      "venue": "RiuNet (Universitat Politècnica de València)",
+      "url": "https://riunet.upv.es/handle/10251/245207",
+      "tags": [
+        "position-and-order"
+      ],
+      "score": 7,
+      "whyItMatters": "Potential update to context or option-position sensitivity; useful for deciding whether older snapshots need retesting.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.05954",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification",
+      "summary": "Selecting a limited number of instances from a large set of candidate texts is challenging. Approaches based on LLMs have weaknesses for such tasks: LLMs are not interpretable, an important requirement when the decisions impact humans; LLMs may display sycophancy, where the LLM is overly positive to seek human approval; and LLMs may be sensitive to prompt injection. In this paper, we introduce the HypOC method to evaluate and classify texts in this setting. The approach conditions an LLM on the possible outcomes, running them independently, before relying on external, simple classification models, enabling interpretability and limiting sycophancy. HypOC relies on ranking to produce the final selection, as rankings are often used in these tasks and help in providing interpretable decisions. As a primary test case, we use the evaluation of submissions to AI conferences. HypOC achieves strong performance on metrics for the paper selection task, outperforming standard LLM approaches and simpler versions of our framework, while being interpretable and sycophancy-aware.",
+      "publishedAt": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05954",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.03202",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
+      "summary": "Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks largely rely on videos consistent with real-world knowledge, making it difficult to distinguish genuine visual understanding from reliance on memorized knowledge. Recent efforts have explored counterfactual videos to stress-test model generalization, but often introduce hallucinated content that compromises video quality and question answerability. In contrast, we propose constructing counterfactual videos through knowledge conflicts, which allow us to introduce deviations from real-world knowledge without requiring visually implausible or hallucinated details. To this end, we introduce VIKON, a benchmark for evaluating video understanding under conflicts between visual evidence and prior world knowledge. VIKON comprises 467 question-answer pairs across 212 unique cases spanning four categories: commonsense, stories, science, and algorithms. Extensive human evaluations validate the quality of VIKON while revealing that over 35% of videos examined from prior benchmarks exhibit issues affecting answerability. Benchmarking 13 state-of-the-art Video-LLMs reveals a substantial gap of over 30 percentage absolute points between the strongest models and human performance. Further analysis reveals a strong tendency for models to favor parametric knowledge over conflicting visual evidence, with failures persisting even when videos are replaced by textual descriptions. We further show that reasoning and world-model-based training improve performance, and propose a simple contrastive decoding method that suppresses text-only priors, consistently outperforming existing decoding approaches across three models.",
+      "publishedAt": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03202",
+      "tags": [
+        "rag-source-conflict"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to RAG source-conflict and external-assertion susceptibility evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.01132",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing",
+      "summary": "Retrieval-Augmented Generation (RAG) has been widely adopted to enable Large Language Models (LLMs) to ground their responses in external knowledge sources. Nonetheless, recent studies show that conflicts between the retrieved external knowledge and the model's parametric knowledge can lead to hallucinatory outputs, and this problem is exacerbated when the retrieved documents contain noise. In this work, we propose Conflict-Aware Representation Editing (CARE), an inference-time representation editing method for improving LLM robustness under noisy knowledge conflict settings. CARE learns a latent editing direction from intermediate representations associated with evidence-aligned and conflict-associated erroneous generations, and uses this direction to mitigate conflict-associated activation patterns during inference. We evaluate CARE across Question Answering (QA) benchmarks and LLMs, showing improvements over retrieval-based and conflict-mitigation baselines, especially under noisy retrieval conditions.",
+      "publishedAt": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01132",
+      "tags": [
+        "rag-source-conflict"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to RAG source-conflict and external-assertion susceptibility evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2611.41367",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
+      "summary": "Retrieval-Augmented Generation (RAG) systems retrieve document chunks by semantic similarity alone, with no mechanism to detect when retrieved chunks contradict each other. We extend a conventional PDF-based RAG system with conflict detection at two pipeline stages: at ingestion time, where a new chunk is compared against similar existing chunks by an LLM-as-a-judge and detected conflicts are resolved by the user before the chunk is admitted, and at retrieval time, where conflicts among top-ranked chunks are surfaced as warnings alongside the answer. We also implement two reranking strategies, a point-wise cross-encoder and a list-wise LLM reranker, and a score-cliff rule that sets context length from cross-encoder scores. The ingestion-time judge reaches an F1 of 81.2% on FEVER and 95.0% on SICK sentence pairs. On multi-claim passages its recall holds near 85% while its precision falls from 92% to 82%, on PDF chunk pairs it attains 95.1% precision and 78.7% recall, and it detects 67.4% of real Wikipedia contradictions. Under the standard TREC-DL protocol, with BM25 retrieval over the full MS MARCO collection, both rerankers raise nDCG@10 from 49.1 to 70.6 and are statistically indistinguishable. The score-cliff rule improves context F1 from 0.57 to 0.64 only after recalibration. End to end, on documents with contradictory revisions, the ingestion check cuts contaminated contexts from 85% to 18% of the affected questions, the list-wise reranker outperforms the cross-encoder by 11.6 points of answer accuracy, and the truncation gain does not carry over to answers.",
+      "publishedAt": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41367",
+      "tags": [
+        "llm-as-a-judge",
+        "rag-source-conflict"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to evaluator reliability, position, verbosity or judge-bias evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2611.39642",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Just Be Human: Cognitive Bias Modeling to Detect LLMs Impersonating Humans",
+      "summary": "Large language models (LLMs) are increasingly able to impersonate human respondents and evade existing detection mechanisms in online surveys and other digital settings. This threatens the integrity of research data that depend on authentic human participation and creates a pressing need for reliable methods of establishing human authenticity. We approach this problem by repurposing cognitive-bias tests. Research on cognitive biases has traditionally treated human responses, and more recently LLM responses, as objects of description and comparison. Here, we instead treat the set of responses to cognitive-bias tests as multivariate information signals for automated classification of individual respondents as human or artificial. Unlike challenge-based approaches that rely on presumed human strengths, with humans expected to outperform machines, our approach leverages paradigms traditionally used to study human fallibility. Respondents thus need not outperform machines but need only answer in ways that are characteristically human. Using responses to established cognitive-bias tasks and an intentionally standard machine-learning classifier, we obtain a mean out-of-sample AUC of 0.993. The same classification procedure yields an AUC of 0.983 against an adversarial survey-taking method developed specifically to impersonate human respondents, and performance remains high when only a small number of cognitive-bias tests are used. These findings provide encouraging evidence that psychologically grounded response patterns can serve as useful signals for addressing the challenge of establishing human authenticity in online research and other digital settings.",
+      "publishedAt": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39642",
+      "tags": [
+        "cognitive-analogy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential controlled test of a human-bias analogue in LLM outputs.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2611.37140",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
+      "summary": "Practitioners adapting 7B-scale language models on consumer 8 GB GPUs routinely iterate through synthetic data generation, 4-bit QLoRA fine-tuning, and pairwise LLM-as-a-Judge evaluation. Through a forensic audit of a 10-checkpoint Chinese CS domain-adaptation pipeline (Qwen2.5-7B-Instruct) and a 24,170-chunk retrieval upgrade (bge-small to bge-large), we uncover a compound Resolution Blind Spot: (1) Open-ended proxies reward textbook style mimicry while masking statistically significant catastrophic forgetting on 1,359 uncontaminated objective CS/AI questions from C-Eval and CMMLU: all six chained r=8, effective-batch-1 adapters lose -2.43 to -3.75 percentage points (pp) vs. base (70.86% to 67.11%-68.43%, exact McNemar p <= 0.039; up to -12.3 pp on Computer Networks) and suffer up to -14.9 pp format-compliance drift. (2) Retraining fresh from base with r=16, effective batch 8, and a grounded LLM verification gate (2,794 verified pairs) completely eliminates forgetting (70.79% vs. base 70.86%, p=1.000; +2.87 pp over the deployed model, p=0.0084) and cuts prediction flips by 57% (230 to 99), yet a 144-item position-swapped LLM judge returns a 61:61 tie (p=1.000), causing rejection of the Pareto-superior model. (3) Exact binomial power analysis explains why: near model parity, position-flip rates climb from 11.8% to 21.5%, inflating the 80%-power MDE of N=144 to 13.1-13.7 pp (realistic +5 pp gains require N=983 prompts). (4) A parallel retrieval audit shows self-prefix testing falsely ranks bge-large -9.7 pp below bge-small, while 934 natural queries yield a null gap (p=0.5195) at 14.7x-15.9x compute cost. We release sft-audit, a lightweight CPU-only four-gate auditing toolkit.",
+      "publishedAt": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37140",
+      "tags": [
+        "llm-as-a-judge"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to evaluator reliability, position, verbosity or judge-bias evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2611.36459",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Search-Tree-Grounded Explanations for Chess",
+      "summary": "Chess engines reliably identify strong moves but provide limited natural-language justification, whereas large language models (LLMs) communicate fluently but remain unreliable at chess search. We present TRACE-Chess, a training-free framework that separates search-based evidence discovery from explanation generation. Given a chess position, a chess engine constructs a search tree, which is augmented with human-plausible alternatives and reduced to a compact subgraph containing supporting and contrastive evidence. An LLM then transforms this evidence into an explanation through either recursive bottom-up aggregation or a lower-cost single-call approximation. We evaluate TRACE-Chess on a stratified benchmark of 100 Lichess puzzles using human assessment and LLM-as-a-judge evaluation. Relative to a position-only baseline, recursive generation improves aggregate human and LLM-as-a-judge scores by 6.6% and 12%, respectively. The single-call strategy achieves smaller gains but reduces token consumption by approximately 85%. These results show that structured engine search evidence can improve the accuracy and overall quality of LLM-generated chess explanations without additional training.",
+      "publishedAt": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36459",
+      "tags": [
+        "llm-as-a-judge"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to evaluator reliability, position, verbosity or judge-bias evidence.",
+      "discoveredAt": "2026-12-04",
+      "status": "candidate-needs-review"
+    },
     {
       "id": "arxiv-2611.33065",
       "source": "arXiv",
