@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "items": [
+    {
+      "id": "pubmed-42452796",
+      "discoveredAt": "2026-12-16",
+      "title": "Progressive Pulmonary Alveolar Proteinosis Diagnosis Masking Pneumonic Lung Carcinoma: Anchoring Bias in Critical Care.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42452796/",
+      "source": "PubMed",
+      "sourceType": "journal article",
+      "publishedAt": "2027 Jan",
+      "journal": "Cytopathology : official journal of the British Society for Clinical Cytology",
+      "doi": "10.1111/cyt.70110",
+      "relatedConcepts": [
+        "cognitive-bias-anchoring-effect"
+      ],
+      "whyItMatters": "Potential research update that passed the scout relevance threshold and needs editorial review.",
+      "score": 8,
+      "rankingReasons": [
+        "direct canonical concept match",
+        "journal or review source type"
+      ],
+      "status": "new"
+    },
     {
       "id": "arxiv-2612.10404",
       "discoveredAt": "2026-12-08",
