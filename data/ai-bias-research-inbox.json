@@ -1,8 +1,170 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "description": "Machine-collected research candidates for AI systematic bias review. Inclusion here does not make a finding canonical.",
   "entries": [
+    {
+      "id": "arxiv-2612.25272",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Talking in Code: A Systematic Review of Human-LLM Conversation in Writing and Reviewing Code",
+      "summary": "Natural language conversation has become a working interface to source code: developers now instruct, steer, and correct large language models in chat panels, editors, pull requests, and agent consoles. We systematically reviewed studies of how developers and large language models communicate when writing and reviewing code. From 3,526 unique records retrieved across four digital libraries, complemented by backward and forward snowballing, we select and analyze 181 peer-reviewed primary studies published between 2022 and mid-2026. Each is coded against sixty extraction fields. The synthesis contributes four reusable structures. T1 is an anatomy of developer-model dialogue that reconciles the units, structures, and move vocabularies used across the field. T2 is a taxonomy of fifteen conversational breakdowns in four macro-failures: intent formation, interpretation, common ground, and control and trust. T3 catalogues thirteen mechanism classes by their moment of intervention in the conversational loop. T4 is an evidence profile that grades every claim by how realistic the interaction was and which turn regime was evaluated. The coverage map shows which mechanism classes and breakdowns appear in the same studies. Few studies combine a proposed mechanism with an account of sycophancy, verification burden, or fluent responses that conceal misunderstanding. Standalone chat interfaces account for 62% of studies. We integrate the four structures into the Common Ground Framework, a reference model with defined procedures for diagnosing conversational tooling, positioning new studies, and auditing evaluations. We derive from the empty regions of the coverage map a ten-item research roadmap for conversation-aware software engineering.",
+      "publishedAt": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25272",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 8,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.17921",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation",
+      "summary": "Vision-language models (VLMs) increasingly draft chest radiograph reports that radiologists then correct. A correction, however, is useful only if it reaches every part of the report that depends on it: the impression, the recommendations and downstream documents. We study this problem, which we term correction propagation, and introduce RadRipple, a benchmark of five types of correction, each instantiated in a correct and an incorrect version from the same template. RadRipple follows every correction through the revised report, three follow-up documents and a final report, and scores each layer against pre-specified, radiologist-reviewed rules, using a large language model (LLM) judge validated per layer or, where it fails validation, blinded human raters. Across 836 held-out corrections and three open-weight VLMs, corrections reach the findings and the impression, but the recommendations miss 35-51% of required updates after management-changing omissions. Corrections that the image contradicts are accepted and propagated almost as readily as correct ones. To close this propagation gap, we propose DARE, a training-free, dependency-aware re-derivation of the dependent sections, which more than halves missed updates in all three models (to 13-25%) and significantly reduces them in four additional models. In contrast, image verification, a recently proposed remedy for sycophancy, raises selectivity to at most 0.10 while increasing missed updates, leaving selective acceptance an open problem. Without per-layer validation, the LLM judge would have overestimated propagation of comparison corrections to the recommendations fourfold. Code is available at https://github.com/meiluzhu/RadRipple.",
+      "publishedAt": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.17921",
+      "tags": [
+        "sycophancy",
+        "llm-as-a-judge"
+      ],
+      "score": 8,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.26161",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
+      "summary": "Rapid advances in large language models (LLMs) and AI agents offer new opportunities to accelerate semiconductor research by linking experiments directly to modeling and analysis. In this work, we present Semiconductor agent Harness for Automated Research and Physics (SHARP), an LLM-based agent harness that integrates multi-agent collaboration, expert-defined protocols, and programmable instruments to automate semiconductor device characterization and analysis. Three cases on oxide semiconductor transistors demonstrate its capabilities. First, SHARP measured the current-voltage and capacitance-voltage characteristics of an oxide semiconductor transistor and used the data to construct a SPICE-compatible compact model. Second, it autonomously selected complementary electrical measurements to extract and analyze dielectric defect distributions and channel defect distributions in oxide semiconductor transistors. Third, it characterized and modeled positive bias temperature instability to evaluate the degradation mechanisms. In all three studies, SHARP substantially shortened the time required for the tasks compared with conventional expert-driven workflows. These results demonstrate the potential of LLM-based agent harness to accelerate semiconductor device research, from electrical measurement to circuit model development and physical mechanisms.",
+      "publishedAt": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26161",
+      "tags": [
+        "agents"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential AI systematic-bias evidence candidate. Review methodology before promoting it to the public catalog.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.21710",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs",
+      "summary": "Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representations. In this paper, we propose the Sparse-Probe Activation Steering (SPAS) LLMs inference framework for token-grained sycophancy intervention. First, SPAS constructs behavior-controlled pairs of sycophantic and non-sycophantic trajectories and extracts their internal activations. Second, internal activations are used to train a $K$-sparse probe to precisely localize sycophancy-related features to a sparse subset of activation dimensions. Then, selecting the most predictive $K$ dimensions constitutes an NP-hard combinatorial optimization problem. SPAS iteratively retains dimensions with the largest probe coefficients and identifies a sparse support. By employing sparsity as an inductive bias, the probe preferentially localizes dimensions most relevant to sycophancy, reducing intervention on general capabilities-relevant representations during steering. Experiments across five LLMs and three interaction formats show that SPAS achieves the highest truthfulness and Sycophancy-Capability Balance (SCB) scores on every backbone.",
+      "publishedAt": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21710",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.22542",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+      "summary": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human expertise. We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models. A deterministic context-engineering layer calibrates approximately 1,000 signals per model against historical behavior and prioritizes them into structured scorecards. Three LLM stages perform model-level evidence synthesis, cross-model portfolio reasoning, and diagnostic assessment, incorporating portfolio-level findings into individual Go, Conditional-Go, or No-Go recommendations. Human reviewers retain final release authority. Across the same approximately 200 release decisions evaluated under three configurations, the full framework improves Go precision from 57% to 96% and Go recall from 17% to 80%, while reducing deferrals from 65% to 11% relative to naive prompting, with only one incorrect Go recommendation where the relevant evidence was available to the agent. In an enterprise deployment spanning approximately 40 models, committed portfolio review turnaround decreased from weeks to days with the same review team. We provide a statistical formulation, a hierarchical governance algorithm, an evaluation protocol, and safeguards designed to mitigate automation bias and preserve localized exceptions. The framework extends LLM-as-a-Judge to quantitative ML lifecycle management and demonstrates the potential of context engineering for scalable, human-supervised model governance.",
+      "publishedAt": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22542",
+      "tags": [
+        "llm-as-a-judge"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to evaluator reliability, position, verbosity or judge-bias evidence.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.23275",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "summary": "For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LLM judge scores better often lose more meaning. Validate: against 1,465 human ratings, a pairwise LLM judge prompted with the domain's plain-language rules reaches the correlation of trained raters and is robust to position bias and self-preference. Diagnose: a critic-refine loop (the loop) built from this judge wins its duels. But the criterion favours simplicity over meaning preservation, and in counselling an omission may remain invisible to the reader. When we score meaning first, the verdict flips in the duels that meaning decides: the loop silently drops or dilutes twice as many of the source's core messages as a larger zero-shot model. A blind human study confirms the reversal. Distill: a 3B on-premise student model reaches meaning parity with its $\\sim 40\\times$ larger teacher when distilled from the meaning-preserving zero-shot outputs rather than from the loop. The teacher's remaining advantage (65:35) lies entirely in simplicity.",
+      "publishedAt": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.23275",
+      "tags": [
+        "position-and-order"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to context or option-position sensitivity; useful for deciding whether older snapshots need retesting.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.20609",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing",
+      "summary": "Evaluating synthesized speech is a key bottleneck for Text-to-Speech (TTS) systems, as WER and Speaker Similarity have largely plateaued. The central challenge is judging higher-order expressiveness such as prosody, emotion, and naturalness. Human listening tests are accurate but labor-intensive and costly, limiting scalability; MOS predictors output an uninterpretable scalar per clip. Proprietary multimodal LLMs are costly, rate-limited, and cannot be trained. Recent dedicated speech reward models partially close this gap, yet they remain local (limited to pointwise or pairwise judgments), rigid in input cardinality, and biased by candidate ordering. Thus, we present LISTEN, a listwise speech-quality reward model that ingests a text prompt with a variable number of candidates and emits an interpretable analysis, fine-grained per-utterance scores, and a global ranking. LISTEN is built on three ideas: (i) Stronger: listwise judging conditions on all candidates jointly, injecting global ranking information that pointwise and pairwise judging cannot capture, thereby avoiding the intransitive preferences that local comparisons induce; (ii) Broader: a variable-cardinality model handles any number of candidates within one framework, unifying pointwise, pairwise, and listwise judging; and (iii) Fairer: Test-time Position Debiasing (TPD), a training-free procedure that marginalizes out position bias by averaging per-utterance scores over input permutations. LISTEN attains strong agreement with human judgments on scores and rankings, approaching Human Inter-Rater Consistency (Oracle) with only a 0.025 gap, while improving Ranking Spearman Correlation over Gemini-3-Pro by 46%. It also selects higher-quality samples, and improves TTS quality as a GRPO reward. Thus, it turns speech evaluation from an opaque scalar into an interpretable, rankable, trainable and alignable reward infrastructure.",
+      "publishedAt": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20609",
+      "tags": [
+        "position-and-order"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to context or option-position sensitivity; useful for deciding whether older snapshots need retesting.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.20431",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs",
+      "summary": "Multimodal large language models (MLLMs) encode images into hundreds or thousands of visual tokens, incurring substantial computational and memory overhead. Pruning visual tokens before the LLM reduces cost across the entire language backbone, yet static budgets struggle with varying visual complexity, and aggressive early pruning risks discarding task-relevant evidence. Conversely, pruning in shallow LLM layers can leverage textual context, but remains unreliable when cross-modal semantics are still insufficient and attention scores suffer from positional bias. To address these limitations, we propose MIGPruner, a training-free progressive visual token pruning framework guided by marginal information gain. Before the LLM, Visual Marginal Information Gain (VMIG) partitions tokens into salient and non-salient pools and scores candidates by jointly accounting for saliency and marginal information gain relative to the selected set, using residual-gain stopping to adaptively determine both the sample-level token budget and pool allocation. Inside the LLM, Semantic Emergence Gain (SEG) combines cross-layer attention increases with absolute attention relevance at a semantic-emergence layer, enabling task-aware pruning with attenuated positional effects. The resulting scores are further reused at a deeper layer for additional contraction without extra importance estimation. Experiments on three representative MLLMs and six benchmarks demonstrate consistent advantages across compression settings. MIGPruner retains 96.1% of the unpruned average performance with only 32 visual tokens on LLaVA-1.5-7B, while retaining 160 tokens on LLaVA-NeXT-7B reduces latency and TFLOPs by 38.4% and 83.4%, respectively.",
+      "publishedAt": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20431",
+      "tags": [
+        "position-and-order"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to context or option-position sensitivity; useful for deciding whether older snapshots need retesting.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.18198",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
+      "summary": "Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricultural professionals' decision making in academic research, advisory practice, policy, and technology. However, current agriculture benchmark datasets are designed to enhance the coverage of agriculture knowledge in LLMs, while the trustworthiness of their responses under professional communication settings remains unknown. To fill this gap, we first curated a benchmark dataset - SycoFarm. Based upon 701 domain-expert-verified agriculture question-answer pairs and agriculture knowledge, SycoFarm also includes ~35k examples designed for a two-round question answer setting where human dispute with various domain knowledge types, pressure tones, and profession levels. We then evaluated agriculture LLM sycophancy and showed that when human challenge correct LLM responses with scientifically misleading agriculture knowledge, the sycophancy rate increases fivefold on average across the 12 LLMs we assessed. In particular, for one agriculture foundation LLM, its sycophancy rate is increased by a factor of 16. Beyond sycophancy evaluation, the high quality and diverse SycoFarm enables mitigating sycophancy. With merely ~800 examples, we applied Direct Preference Optimization (DPO), achieving an average 64% reduction in sycophancy rate on unseen examples. Our proposed SycoFarm benchmark dataset and results offer foundational discovery into agricultural knowledge-based LLM sycophancy and inform the development of reliable LLMs for supporting agricultural professionals.",
+      "publishedAt": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18198",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.14954",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context",
+      "summary": "Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether an LLM can similarly be steered toward a target behavioral trait through seemingly unrelated context from general-purpose data. To explore this, we greedily construct contexts of request-response exchanges, guided by how they shift the model's internal activations toward the trait. Across four models and four traits (hallucination, evil, sycophancy, and humor), we find that contexts of typically 5-10 exchanges induce strong behavioral shifts, raising target trait expression scores by 37.5 points on average over no context (0-100 scale). Yet our contexts show low semantic similarity to the trait and are not flagged as behavior-steering instructions by an LLM judge. Analysis suggests that their effect arises from non-additive interactions that amplify subtle cues across exchanges, with selected contexts favoring longer, open-ended, and first-person writing. Moreover, these contexts can transfer across model families and to larger models up to 235B parameters. Our findings suggest that reading a context alone may not reveal how it affects a model, and that the gap between what data say and what models learn extends beyond training. Code is available at https://github.com/zzzlou/steering-by-osmosis.",
+      "publishedAt": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14954",
+      "tags": [
+        "sycophancy",
+        "llm-as-a-judge"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-18",
+      "status": "candidate-needs-review"
+    },
     {
       "id": "openalex-w7248802714",
       "source": "OpenAlex",
