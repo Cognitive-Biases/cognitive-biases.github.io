@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-22",
   "items": [
+    {
+      "id": "pubmed-43193263",
+      "discoveredAt": "2026-12-22",
+      "title": "Diagnostic accuracy and the \"push to definitiveness\": anchoring bias in cytopathology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193263/",
+      "source": "PubMed",
+      "sourceType": "journal article",
+      "publishedAt": "2026 Dec 1",
+      "journal": "Journal of the American Society of Cytopathology",
+      "doi": "10.1016/j.jasc.2026.11.007",
+      "relatedConcepts": [
+        "cognitive-bias-anchoring-effect"
+      ],
+      "whyItMatters": "Potential research update that passed the scout relevance threshold and needs editorial review.",
+      "score": 8,
+      "rankingReasons": [
+        "direct canonical concept match",
+        "journal or review source type"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "openalex-w7253046958",
+      "discoveredAt": "2026-12-22",
+      "title": "Hindsight bias and the formation of mistaken investor expectations after market crashes",
+      "url": "https://doi.org/10.36887/2415-8453-2026-4-31",
+      "source": "OpenAlex",
+      "sourceType": "journal article",
+      "publishedAt": "2026-12-19",
+      "journal": "Ukrainian Journal of Applied Economics and Technology",
+      "doi": "10.36887/2415-8453-2026-4-31",
+      "relatedConcepts": [
+        "cognitive-bias-hindsight-bias"
+      ],
+      "whyItMatters": "Potential research update that passed the scout relevance threshold and needs editorial review.",
+      "score": 6,
+      "rankingReasons": [
+        "direct canonical concept match",
+        "journal or review source type"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "pubmed-43223714",
+      "discoveredAt": "2026-12-22",
+      "title": "Confirmation Bias in the Face of Debunked Information.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223714/",
+      "source": "PubMed",
+      "sourceType": "journal article",
+      "publishedAt": "2026 Dec 21",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "doi": "10.1523/jneurosci.0750-26.2026",
+      "relatedConcepts": [
+        "cognitive-bias-confirmation-bias"
+      ],
+      "whyItMatters": "Potential research update that passed the scout relevance threshold and needs editorial review.",
+      "score": 6,
+      "rankingReasons": [
+        "direct canonical concept match",
+        "journal or review source type"
+      ],
+      "status": "new"
+    },
     {
       "id": "pubmed-42452796",
       "discoveredAt": "2026-12-16",
