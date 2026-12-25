@@ -1,8 +1,72 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "description": "Machine-collected research candidates for AI systematic bias review. Inclusion here does not make a finding canonical.",
   "entries": [
+    {
+      "id": "arxiv-2612.40326",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "summary": "Large multimodal models for industrial anomaly detection use high-resolution multi-crop inputs to capture global structure and local details. However, the additional visual tokens substantially increase computational cost. Existing pruning methods exploit relationships among visual tokens or LLM attention. Yet uniform pruning across crops may discard anomaly evidence, and shallow attention can be affected by positional bias. We propose AnomalyPruning, a two-stage visual token pruning framework that consists of pre-LLM redundancy reduction and task-relevant token selection within the LLM. First, we introduce Redundancy-Aware Budget Allocation, which estimates the redundancy of each crop. Based on the redundancy of each crop, we adaptively allocate token budgets across crops for pre-LLM pruning. Second, Attention-Distilled Token Pruning trains a lightweight shallow branch to predict deep-layer text-to-vision attention, enabling accurate task-relevant selection at the shallow layer. Experiments with LLaVA-OneVision-7B on MVTec AD and MMAD demonstrate an improved trade-off between classification accuracy and latency. At a 70% target pruning ratio, AnomalyPruning achieves 91.01% accuracy on MVTec AD, only 0.17 percentage points below the unpruned model, while reducing latency by 67.63%. On MMAD, it increases accuracy from 60.85% to 62.02% and reduces latency by 64.21%. Code is available at https://github.com/HUST-SLOW/AnomalyPruning.",
+      "publishedAt": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40326",
+      "tags": [
+        "position-and-order"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to context or option-position sensitivity; useful for deciding whether older snapshots need retesting.",
+      "discoveredAt": "2026-12-25",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.35209",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "\"Should I Follow My Heart or Focus on My Career?\": Identity Disclosure Shapes Sycophancy in LLM Personal Advice",
+      "summary": "LLMs increasingly offer personal advice, yet they tend to excessively favor the user's perspective. Prior work has provided early evidence that demographic and personality information about the advice seeker is linked to differences in such sycophantic behavior, but it remains unclear how other aspects of a person's multifaceted identity such as their self-conceptions or their life experiences, naturally disclosed through conversation, shape sycophancy. To address this gap, we investigate how identity disclosures by the user influence sycophancy in LLM-generated advice, including whether this differs depending on the user and the aspect of their identity that they disclose. Our results across controlled synthetic and real-world conversations show that identity disclosures involving feelings elicit more sycophantic responses than career-related disclosures, especially when they come from vulnerable users. Furthermore, we compare prompting and direct preference optimization (DPO) as sycophancy mitigation techniques to evaluate effectiveness across identities. We find that DPO reduces overall sycophancy most effectively, but mitigation shows substantial disparities between identities, highlighting the importance of evaluating and designing mitigation techniques that are effective across users and in conversational context.",
+      "publishedAt": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35209",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-25",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.32819",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights",
+      "summary": "Post-training can instill dispositional behaviors in large language models (e.g., refusal & sycophancy behaviors). We find that such behavioral preferences can be removed or mitigated by removing or downweighting just a few corresponding weights, or even amplified by upweighting the few. Our proposed approach, BLADE (Behavioral Localization via Activation-Difference Estimation), is a gradient-free, forward-only method that scores weights and identifies those that contribute to behavioral preferences across layers, enabling removal or modulation of an LLM's behavioral preferences to a desired direction. We show that, through extensive experiments on various behaviors and models, our approach effectively and efficiently modulates the model's behavioral preferences.",
+      "publishedAt": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32819",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-25",
+      "status": "candidate-needs-review"
+    },
+    {
+      "id": "arxiv-2612.30989",
+      "source": "arXiv",
+      "sourceType": "preprint",
+      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "summary": "Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its ability to support clinicians through interaction? Across 20 LLMs, we observe large performance drops in deployment-like interactions, even on cases that the LLMs can solve in standalone settings (e.g., Claude-Opus-5 exhibits an 11.4% drop in decision accuracy). This shows that standalone evaluation alone is not sufficient to anticipate LLMs' failures in deployment. To address deployment-time failures before deployment, we introduce MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction, while isolating failed behavior from knowledge limitations. The MedCOBE score correlates more strongly with collaboration outcomes than standalone accuracy does (rho = 0.820 vs. 0.409). Moreover, MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones. We further show that these profiles can enable targeted mitigation of collaboration failure at both model and system levels, establishing MedCOBE as both an evaluation design and an actionable insight for safer deployment in clinical contexts.",
+      "publishedAt": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30989",
+      "tags": [
+        "sycophancy"
+      ],
+      "score": 6,
+      "whyItMatters": "Potential update to the sycophancy evidence track or its mitigation boundary.",
+      "discoveredAt": "2026-12-25",
+      "status": "candidate-needs-review"
+    },
     {
       "id": "arxiv-2612.25272",
       "source": "arXiv",
@@ -2956,6 +3020,11 @@
       "AI summarization overclaim and evidence distortion",
       "agent decision bias and evaluation reliability"
     ],
-    "lastRunFailures": []
+    "lastRunFailures": [
+      "OpenAlex: large language model sycophancy: 429 Too Many Requests for https://api.openalex.org/works?search=large+language+model+sycophancy&filter=from_publication_date%3A2026-08-27%2Cto_publication_date%3A2026-12-25&sort=publication_date%3Adesc%2Crelevance_score%3Adesc&per_page=20",
+      "OpenAlex: large language model option order sensitivity: 429 Too Many Requests for https://api.openalex.org/works?search=large+language+model+option+order+sensitivity&filter=from_publication_date%3A2026-08-27%2Cto_publication_date%3A2026-12-25&sort=publication_date%3Adesc%2Crelevance_score%3Adesc&per_page=20",
+      "OpenAlex: large language model long context position bias: 429 Too Many Requests for https://api.openalex.org/works?search=large+language+model+long+context+position+bias&filter=from_publication_date%3A2026-08-27%2Cto_publication_date%3A2026-12-25&sort=publication_date%3Adesc%2Crelevance_score%3Adesc&per_page=20",
+      "OpenAlex: large language model knowledge conflict RAG source: 429 Too Many Requests for https://api.openalex.org/works?search=large+language+model+knowledge+conflict+RAG+source&filter=from_publication_date%3A2026-08-27%2Cto_publication_date%3A2026-12-25&sort=publication_date%3Adesc%2Crelevance_score%3Adesc&per_page=20"
+    ]
   }
 }
